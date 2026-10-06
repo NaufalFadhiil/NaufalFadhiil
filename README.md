@@ -14,17 +14,24 @@
 
 <hr>
 
-### 💻 Tech Stack
+### 💻 Mobile 
 [![Skills](https://skills.syvixor.com/api/icons?i=visualstudiocode,androidstudio,flutter,dart,firebase)](https://github.com/NaufalFadhiil/)
 
 <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
 
-### 🔍 Testing
+### 🔍 QA/Testing
 [![My Skills](https://skillicons.dev/icons?i=pycharm)](https://github.com/NaufalFadhiil/)
 [![My Skills](https://skillicons.dev/icons?i=python,javascript,selenium)](https://github.com/NaufalFadhiil/)
 [![Skills](https://skills.syvixor.com/api/icons?i=cypress)](https://github.com/NaufalFadhiil/)
 <img src="https://iconic-api.onrender.com/dark/pytest" width="52px" />
 [![My Skills](https://skillicons.dev/icons?i=postman)](https://github.com/NaufalFadhiil/)
+
+<img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
+
+### ♾️ DevOps
+[![Skills](https://skills.syvixor.com/api/icons?i=linux,debian,bash,git,docker)](https://github.com/NaufalFadhiil/)
+
+  <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
 
 <hr>
 
@@ -52,5 +59,3 @@
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=NaufalFadhiil&theme=react-dark"/>
 </p>
-
-  <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
