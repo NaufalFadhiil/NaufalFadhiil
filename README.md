@@ -29,7 +29,9 @@
 <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
 
 ### ♾️ DevOps
-[![Skills](https://skills.syvixor.com/api/icons?i=linux,debian,bash,git,docker)](https://github.com/NaufalFadhiil/)
+[![My Skills](https://skillicons.dev/icons?i=linux)](https://github.com/NaufalFadhiil/)
+[![Skills](https://skills.syvixor.com/api/icons?i=debian,bash,git,docker)](https://github.com/NaufalFadhiil/)
+[![My Skills](https://skillicons.dev/icons?i=aws)](https://github.com/NaufalFadhiil/)
 
   <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
 
